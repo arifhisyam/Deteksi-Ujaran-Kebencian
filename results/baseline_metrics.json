@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.8397,
+  "precision_hs": 0.808,
+  "recall_hs": 0.814,
+  "f1_hs": 0.811,
+  "f1_macro": 0.8359,
+  "best_C": 1
+}

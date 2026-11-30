@@ -1,0 +1,207 @@
+text_clean,label_asli,prediksi,prob_hs,jenis
+Gimana rasanya nyabu bang?,1,0,0.174,False Negative
+Pada 2009 DF diajak sutiyoso bergabung dgn LBP-AMHP dkk yg sdh mempersiapkan Jokowi jadi Presiden RI; ; DF jadi donatur utama pencitraan Jokowi 2010-2014; ; SBY yg sdh berkoalisi dgn LBP-AMHP dkk mengangkat DF jadi menteri perumahan Okt 2011 utk memudahkan,0,1,0.608,False Positive
+"Tenang ntar lagi dukhan, muslim sehat2 saja hanya kena flu sedikit, kafir & munafik keluar nanah dari telinga & tubuhnya bengkak 40 hari kemudian modar !!!",1,0,0.472,False Negative
+Ga jelas nih admin apa presiden partai ð???asalll banget pokoknyah,0,1,0.623,False Positive
+"Kelompok mana yg berhasil mengkapitalisasi Gatot, gua duga mrk-lah yg ketiban momenum. Entah bowo, kelompok cikeas atau jokowi.",1,0,0.445,False Negative
+Bkn keren lgi namanya saja gubernur indonesia. Presiden karang ja ga da yg bilang presiden indonesia... presiden cebong baru banyak yg bilang wkwkwkk,1,0,0.453,False Negative
+Perbandingan fotonya jangn kek gni siiichhh pak.... Nyerem2in aj. #trauma pernah dikejar bencong!,0,1,0.66,False Positive
+Ngambil referensi dari statust Fb....twitter....ig....dll ditanyain no kontak alasan lupa.... Bangsaa tolol emang....makanya nggak maju maju.....,1,0,0.442,False Negative
+Udah d jamin emang pasti hidup tenang sm bahagia klo ganti presiden???,0,1,0.651,False Positive
+"Suruh mundur aja dari sekarang, daripada malu maluin. Kok ngarep didukung ulama.? Emang gak ada Parpol yang dukung.? Ndang bali o",0,1,0.745,False Positive
+Woey jangan. Maho nih,0,1,0.794,False Positive
+"ya, cacat rupa HA HA HA",1,0,0.386,False Negative
+Hanya butuh laki setia bukan laki bajingan,0,1,0.562,False Positive
+Masa kaga tau princess. Udik bener ?,1,0,0.469,False Negative
+"Jika ada tokoh agama, Lalu berpolitik praktis untuk jabatan2 publik?, Dengan menggunakan identitas keagamaan?. ?. Itu di lingkungan agama Budha, Ibaratkan ada yang mengaku biksu, Tetapi makan daging iya, Minum miras pun iya, Bahkan berkeluarga",1,0,0.311,False Negative
+Kampret merah tuh apa?.-.,0,1,0.579,False Positive
+Itu minta nete sama elu,0,1,0.524,False Positive
+"Datang ke PSK soalnya dulu aku pernah ditawarin dari gerindra , kalau joko wi jd lg rakyatnya kere suruh pada jual diri , bisa kali bantu .",1,0,0.204,False Negative
+"Pak Prabowo capres 2019 masalah jadi presiden rakyat yang memilih,aku ikut senang rakyat indonesia masih butuh hiburan",0,1,0.749,False Positive
+"Gw ntral deh tak, gw juga ga ngerti masalah kalian Intinya semua yg dukung presiden gw pak gw ikut ( ya krn memang pemimpin negeri ini yg sah ya pakdhe Jkw ). Siapapun yg menghina & memfitnah pemimpin gw pakdhe Jkw",0,1,0.695,False Positive
+PAK SMP NE BAPAK DULU SKR DIPUKILI OLEH JOKO KRISTANTO.,1,0,0.469,False Negative
+UWOY JADI BENCONG JUGA HAHAHAHA,0,1,0.516,False Positive
+"Kampret itu disaat lo bener2 udh bisa jauh dr dia, udh 80% moveon, udh bisa lupain semua tentang dia eh...... Tiba2 dia nge chat/sms LAGI.",0,1,0.521,False Positive
+halah ngomongin di belakang bisa begitu di samperin ciut HAHAHAHA KAMPANG,1,0,0.461,False Negative
+hue mimpi gua buta asw amit2,0,1,0.501,False Positive
+Nipu kok msh berani bilang diuji allah?hadeh..ampun deh pekok bin idiot tuh org,1,0,0.493,False Negative
+"Bang Adian pernah bilang, sebelum berniat Ganti Presiden tentukan dulu siapa lawannya Pak Jokowi di 2019. baru adu program.",0,1,0.865,False Positive
+gmn dgn etnis cina yg ada di indonesia? Imigran gelap jg kan?,1,0,0.484,False Negative
+"Udah sok tau, trus komentarnya sok pinter pula. Hhmmmm.... Pengen gue gampar bibirnya pake wedges bencong",0,1,0.669,False Positive
+Kenapa setelah peristiwa 98 Prabowo diberhentikan dari TNI? Dan kabur ke Jordania? Ada yg bisa kasih penjelasan?,1,0,0.485,False Negative
+"iya, jadi gitu ya monyet, anjing! gua gampar lu lama-lama. kesel jadinya astaghfirullah hal'adzim, gaboleh ngomong kasar, maapin 3x, NGENTOT",1,0,0.334,False Negative
+bangga ye pacaran sama bekas gw?hahahaha buat gw mantan kaya tai gitu ibarat maenan bekas yg udah ga kepake sama sekali! ckckck,1,0,0.292,False Negative
+Iyak 9% nama grup dari brodus cina. Stray kids ga nonton. Ga terlalu minat....,0,1,0.526,False Positive
+"Toh kita bukan negara satu agama. Gak akan hilanglah budaya itu cuma karena pengaruh satu agama. Yah kecuali si mayoritas ini masih kayak sekarang sih, rese maksa-maksa orang yang tidak satu agama sekalipun.",1,0,0.391,False Negative
+Bulan puasa mah dilanrang mengeluarkan kata kata kasar >anjing setan bangsat kampang bedul.,0,1,0.524,False Positive
+"Jaewon lagi maen sama hanbin, raesung dan antek antek si pembuat lagu",0,1,0.545,False Positive
+Lagi! Isu kemanusiaan Rohingya membuktikan ketidakcermatan dan Tim dalam mengelola sebuah isu.,1,0,0.414,False Negative
+ehem ... kayaknya sudah saatnya di turunkan pakde nih. akal sehatnya ga jalan,1,0,0.424,False Negative
+"Lalu kembali aku bebisik kepadanya dgn lebih lembut dan penuh cinta, ""raimu mangan gaji buta kampret!",1,0,0.165,False Negative
+"Sya jadicuriga mungkin uang 1,6T itu dibuat biaya kampanye pilpres kok bisa budiono jdi wapres di detik2terahir ini mugkin sekenario mantan presiden ,wakilnya gk bisa kena hukim alias kebal hukum",1,0,0.389,False Negative
+Wkwkwk update selalu gua ttg bencong satu itu,1,0,0.189,False Negative
+Goblok kok rauwisuwis ... #NakalBolehGoblokJangan,0,1,0.561,False Positive
+"Hai kau kalau ngomong pakai data, jangan by congor doang loh.., mana nasionalisme loh belain TKA, dasar kau",0,1,0.922,False Positive
+Pokonya kita bales tu partai silit item,1,0,0.228,False Negative
+"misal bikin 3 besar gubernur paling berprestasi, itulah yg dipilih rakyat, dgn mekanisme itu siapapun gubernur yg jelas prestasiny nyata bukan hasil pencitraan bisa jd pres dan pasti bukan melulu org jawa.",0,1,0.501,False Positive
+Ahok: Masih Perlu Diskusi untuk Terapkan Sistem Ganjil-Genap,0,1,0.56,False Positive
+Selamat datang di tim yg dulunya berjaya sekarang menyisakan pemain2 burik,1,0,0.368,False Negative
+itu mah jupe nya yg cupu hahaha,0,1,0.568,False Positive
+"And begitu membenci PKS, apakah anda itu agen Yahudi atau Komunis ?",0,1,0.557,False Positive
+Dalam perpolitikan di suatu negara butuh partai komunis biar ujung2nya kebijakan pemerintah minimal sosialis ye kan. Logikanya sebagian besar aset negara sudah di tangan privat.,0,1,0.579,False Positive
+urut berduka atas matinya ketidak adilan dan kedzholiman rezim ini.,1,0,0.401,False Negative
+Emang era Jokowi punya tim mawar? Emang era Jokowi culik aktivis? Emang era Jokowi ngebantai orang (seperti tragedi Tanjung Priok atau pembersihan PKI)? Gitu aja jawab dulu,0,1,0.858,False Positive
+Tolong bawa ke rsj secepatnya,1,0,0.283,False Negative
+KPK Panggil Sederet Mantan Anggota DPR Terkait e-KTP,0,1,0.633,False Positive
+Lalu anda ingin menyebutnya kafir menggunakan logikanya surat alkafirun dari ustad tengku zul?? Tafsirnya mana itu??,0,1,0.548,False Positive
+KEK NYA SEBELUM INI UDAH BURIK JUK ( ) #JFC,0,1,0.598,False Positive
+"Ambang batas capres dimasalahkan skr krn hal ini membuat langkah2 politik oposisi tdk diuntungkan. Mayoritas partai yg tdk tertarik lg dgn figur Prabowo membuat gerakan tagar ganti presiden menjadi satu2nya gerakan yg ditawarkan,",0,1,0.506,False Positive
+"Jidatnya Gosong ,gaya Islami tp Mentalnya Bajingan,pedagang Agama,calo ibadah Uang org mau ibadah di embat,ini lbh busuk dan",1,0,0.471,False Negative
+"Intinya yg kamu katakan itu lawan katanya,,intine lekno matamu,aku bajingan kuwe yo bajingan podo wae rak usah kakean aliby intine podo.",0,1,0.775,False Positive
+Apa sudah melihat lokasi Muhammad membantai 800 Yahudi sekitar 1400 tahun lalu Bung Lukman?,1,0,0.345,False Negative
+Klo onta kmna ya,0,1,0.612,False Positive
+"Widih, nanti kamu saya pilih buat jadi presiden.",0,1,0.613,False Positive
+"Hahaha mcm babi ayat, pandai tak berotak",0,1,0.592,False Positive
+Yang maksa si,0,1,0.655,False Positive
+Amiinnnn; Dan Semoga Pak Jokowi jadi presiden lagi.,0,1,0.648,False Positive
+"Ade ustad yg otaknye nangkring di dengkul sampai susah jalan kalau gak dibantu amplop, tetep dibiarin NgOCEh ngalor kidul. Ade ustad miara jenggot bandot, doyannya jd provokator, nyantai2 aja die, gak diapa-apain. Ade ustad perutnye bun",1,0,0.411,False Negative
+"Serbuan TKA China, lalu Polisi bersama, lalu penyelundupan senpi... Hmmm ada apa yaaa?...",1,0,0.434,False Negative
+bangga lihat gubernur indonesia ini ð??? bismillah ya Pak #aniespresiden2019,0,1,0.697,False Positive
+"Admin gerindong pamer ""kepintaran""..",0,1,0.535,False Positive
+"HRS ada di tempat jauh saja para cebong sudah begitu kalutnya, apalagi kalo ada deket di sini....",0,1,0.655,False Positive
+"Apaansi tai baru gt doang belagunya udah selangit. Ga inget ada karma? Ntar bbrp taun lagi kalo idol lu flop, gua ketawa paling keras.",1,0,0.416,False Negative
+Si Aseng mau rebut kekayaan Indonesia..,0,1,0.549,False Positive
+anak setan,1,0,0.394,False Negative
+"Makin ke sini makin ngerasa bacot orang gada habisnya, tapi hidupnya tetep gitu gitu aja.",0,1,0.553,False Positive
+ya emang NU musuh yg ditakuti PKI coba lu baca buku sejarah banyak dijual BK membuat nasakom itu Krn kemauan BK untuk mengakomodir 3 partai besar pada masa itu NU 'ikut' agar pemerintah tdk 100% dikuasai PKI bl,0,1,0.561,False Positive
+"-c- ikut bersama kami."" Kao yang dari tadi menahan emosi, akhirnya meledak juga. ""Bajingan. Keparat kau. Aku ini lelaki! Aku tekan kan sekali lagi, LELAKI!! Cuih."" Dadanya naik turun, wajahnya merah bagaikan kepiting rebus. Rupanya, ia juga",1,0,0.283,False Negative
+POTONG ONTA SEPULUH CUKUP TYDACK,0,1,0.588,False Positive
+"??? buruk sekali perilaku anda, Djan Faridz sy tak kenal dan tak pernah ketemu selama pilpres. ; ; Sutiyoso sy tau dan sy dukung dulu jd Ka BIN. ; ; Anda ngawur dlm hal ini. Tolong ganti dulu ava mu, kasian Almarhum Lopa km pake wajahnya sementara km tukan",1,0,0.295,False Negative
+Komisi I DPR RI Berharap Mutasi Perwira Dilakukan Panglima TNI yang Baru,0,1,0.538,False Positive
+Aku tak tau sukmawati Yang kutau seorang pembaca puisi tak bernurani Aku tak kenal sukmawati Yang kukenal Iblis sedang m,1,0,0.123,False Negative
+Asal SETIA bayar pajak. Dan uang pajaknya tdk utk bayar upah orang-orang yg mau mengubah UU KPK,1,0,0.433,False Negative
+kira kira ekspresi pas kaget nya gimana ya?? teriak ayam ayam apa cebong cebong cebong,0,1,0.839,False Positive
+"Sekarang yang gembel gembel twitter dan whatsapp chat gak jelas di whatsapp langsung block apa lagi yang bebencongan minggir cuihhhh kenapa gak cepat kena mati aja kek yang banci2 dan feminim sialan ganggu orang aja , Orang dri baik2 sampe kasar emang dasar bencong gak tau malu",0,1,0.64,False Positive
+"Andai tak ada Pak Harto, Indonesia sudah jadi negara komunis. Satu dari dua ideologi yg saya benci.",0,1,0.619,False Positive
+Penampilan serasa paling suci sedunia. Tp kelakuan kyk setan. Ga punya empati ama keluarga korban bom kmrn,1,0,0.417,False Negative
+ONTA SIAPA YANG DIBALIK. KASIAN IH :(((((,0,1,0.538,False Positive
+"Kata para pki biadab agama itu candu masyarakat tapi kalau agama itu digunakan untuk melawan feodalisme & kapitalisme baru agama itu benar. Hei bajingan, begitu rendahkah kalian menganggap orang yg beragama? ingin menjadikan kami ala",1,0,0.459,False Negative
+"aktris dehh :\'( tar kamu jd transgender kalo aktor :""(",0,1,0.508,False Positive
+"Di Hadapan Ulama, Rommy Jelaskan Alasan PPP Dukung Jokowi",0,1,0.5,False Positive
+"Ini salahnya Kafir Nenggolan di ajak nonton film Kafir, terus di panggil jd Bang dan Lai , keok Belgium",1,0,0.452,False Negative
+"Mmg Rezim saat ini bnyk oknum POLRI yg Arogan,ini Krn Rakyat sgt lemah dan Hukum tumpul keatas dan tajam ke bawah.",0,1,0.532,False Positive
+"Memang koplak itu PASI. Banyak ""saran2"" nyeleneh di rezim ini.",0,1,0.606,False Positive
+"indiehome ini kacrut emang. pernah saking kesel, teknisi dateng beberapa kali cuma cek, pergi, ga solve juga. sampe 7 hari, akhirnya kudu pake ketebelece dari seorang Dirjen + bakal nulis di Koran Kompas. Gada 1 jam langsung beres. Ngehe~",1,0,0.294,False Negative
+"jk ini benar, aparat sdh menjadi alat kekuasaan yg sedang panik, harusnya aparat adalah pelayan masyarakat, bukan pelayan penguasa, tak ada dasar hukumnya tenda ini boleh disita.. Ini Kisah Supriadi, Pemilik Becak Dengan Tenda #2019GantiPresiden -",0,1,0.697,False Positive
+Saya NU saya tidak mengakui said aqil sebagai kiai dan saya tidak akan pilih jokowi.,1,0,0.311,False Negative
+Bolot aja biar legenda,0,1,0.728,False Positive
+kristen sdh di tapir2in diharam-haramin !!,1,0,0.17,False Negative
+"3.Klaim rezim #jkw yang membanggakan keberhasilan mendistribusikan 262.321 bidang seluas 199.726 ha aset bekas hak guna usaha partikelir dan #tanah terlantar, pada dasarnya tak lebih dari sertifikasi tanah. |#keadilantanah",0,1,0.517,False Positive
+bejad,0,1,0.677,False Positive
+Allan Nairn : Ini Yang Akan Terjadi Kalau Prabowo Jadi Presiden,0,1,0.598,False Positive
+Pas bgt Poto sama soulmatenya nasi kotak! . Tapi klo di sebut pasukan nasi kotak ga terima! Ya salaaaam....,1,0,0.146,False Negative
+Jgn pernah memilih pemimpin penuh kecurangan seperti ini; #BalikinKeSolo; #BalikinKeSolo,1,0,0.354,False Negative
+Jd clear islam nusantara bkn agama cm budaya doang ya brooh yg d pengaruhi ajaran islam btw scr kgk langsug bs d blg kafir ya pe nganutnya kl menngacu ucpn ente,1,0,0.434,False Negative
+"yang kelima usir orang-orang budha dan kristen dari indonesia, yang terakhir bakar semua rumah rumah orang-orang kristen dan budha",1,0,0.392,False Negative
+Gak begitu my habi bani switi darling,0,1,0.717,False Positive
+"Pak membawahi Dirjen agama2, Anda dapat mbuat perbandingan posisi Tuhan dalam ajaran agama",1,0,0.437,False Negative
+"dengan senang hati. Si cewek tadi dilepasin dan si mbaknya naik ke angkutan umum itu. Jadilah di mbaknya di gang bang sama para rapist kunyuk itu. Setelah selesai, si mbaknya balik ke mobilnya. Sebelum ngegas pergi, dia bilang ke para rapist itu.",1,0,0.375,False Negative
+Apankah pengganti kata kafir 2k17 di 2k19? Syiah? JIL? Komunis?,0,1,0.571,False Positive
+"Main ke pos ronda ngarepin temen ngobrol, yg ada bocah maen mobel lejen bangsad",1,0,0.298,False Negative
+"Ini rezim sensasional, tindakan dn peristiwa diluar NALAR kita smakin dominan terjdi, berdoalah smoga tidak ada yg mendeklarasikan Islam Cebong Nusantara .",1,0,0.482,False Negative
+"Iki apik biyat, senng aku nyawang poto iki. Presiden Jancuk dan semoga yang disamping berkenan jadi Wakil Presidennya. Minimal penasihat Presiden Jancukers. Heuheuheu",1,0,0.178,False Negative
+Rezim jangan panik dan ketakutan dengan hashtag... #2019GantiPresiden,0,1,0.888,False Positive
+"Setelah sibuk jilatin bokong jokowi, ngabilin dpt ilham seperti, subhanallah",1,0,0.481,False Negative
+NAON ATUHLAH!!!!! SUDAH NETE AJA DULU YG BENAR GBLG!!!!!!,1,0,0.448,False Negative
+"Keren nih programnya. Terimakasih Jokowi. Pak Jokowi memang baik. Dan, BAIKNYA Tahun depan istirahat saja ya...",1,0,0.405,False Negative
+"Assalamualaikum.. siapa yg bela kresten penyembah bangke yesus busuk itu, ga ada satupun yg bela kresten yg bodoh itu.",1,0,0.364,False Negative
+"Ape tu ayat ringkas? Bahasa makhluk aseng eaa? "" X "" "" gn "" "" assalam "" "" wassalam "" Hahaha makin mengarut cara hidup korang ni",1,0,0.353,False Negative
+"Doa itu yg baik untuk bangsa. Tak ajarin CARA ISLAM bukan cara PKS yg ngaku partai dakwah tapi gak genah.; ; Ya Allah, jka Engkau kehendaki Jokowi lagi, berilah petunjuk agar beliau mampu membawa bangsa ini menjadi maju. Jika Engkau kehendaki",0,1,0.558,False Positive
+"KENAPA GUE NANGIS ANJIR, CUPU LO FIK!",1,0,0.495,False Negative
+banyak cina yang pilih jokowi jadi aku pilih bowo aja,0,1,0.687,False Positive
+Orang yg suka merusak generasi muda adalah manusia ateis atau komunis.; #2019GantiPresiden,0,1,0.839,False Positive
+"RRC spt yg kita semua tahu menganut hukum kewarganegaraan dgn Azas ius sanguinis. Shg semua org keturunan Tionghoa/ China dianggap WN RRC. 1998 dari perspektif RRC itu dpt diKLAIM seakan2 menyakiti, memperkosa, membunuh WN RRC",0,1,0.644,False Positive
+"wkkkkkk, dasar cebong",0,1,0.942,False Positive
+Kitab suci bukan hnya islam yg punya. Tp smua umat beragama. U punya agama gk?,0,1,0.665,False Positive
+"Coba bersikap bodo amat sama hal yang ga penting dari hidup kamu. Kalo kamu buat kesalahan, gapapa, kamu manusia",0,1,0.633,False Positive
+"Pak Muhammad naik buraq dari Mekah ke Yerusalem, pasti dongeng, naik apa Ibrahim ke Mekah?",1,0,0.452,False Negative
+Ruhut tambah gila Tun,1,0,0.47,False Negative
+"tapi gua penasaran sebenernya itu bener ga sih ahahah apa nyari kambing hitam aseng aja.. rusia juga misterius, diem aja ga nanggapin apa2.. ya tp kalo secepetnya bisa bikin hancur mrk gpp asal jangan drag us all juga ahahaha pemerintah",1,0,0.442,False Negative
+yang komunis itu siapa,0,1,0.662,False Positive
+udh tua tpi dongo,0,1,0.728,False Positive
+35.Umat Islam harus selalu memiliki kriteria sendiri terhadap pilihan pemimpinnya. pemimpindarimasjid jangan pilih pemimpin non muslim,1,0,0.358,False Negative
+bisa aja gembel nya lu jae,0,1,0.582,False Positive
+Kalo kamu ga join sq pemes kamu gabakalan kepilih Kalo followers kamu ga puluhan ribu kamu hanya butiran ampas(?) ^ Begitu siiii istilahnya skrng,0,1,0.726,False Positive
+Yakali Pak TNI suruh urusin sampah plastik...,0,1,0.704,False Positive
+"Tidak semua laki laki brengsek, tapi laki laki brengsek itu benar benar ada di dunia ini",0,1,0.505,False Positive
+Patroli nih . Banyak juga otak nya yg ke geser pdhal baru tanggal muda ko pda gila gila,0,1,0.541,False Positive
+Apanya yang kebuka kemunaqikannya,1,0,0.344,False Negative
+Tapi kadang ade member yang babi main sedap tekak setiap hari nak dibelanje,1,0,0.131,False Negative
+Aja ditolak NU apa lg Ahok yg keturunan tionghoa dan nasrani,0,1,0.567,False Positive
+Akutu ndabisa kalo kamutu Sssst bacot,0,1,0.504,False Positive
+": *waktu temennya abis liat ceramah di yutup* Jadi menurut lo pemimpin itu harus laki2 ya? : iya, di agama gue laki2 yang pantas jadi pemimpin! : ooo.. kok",0,1,0.525,False Positive
+Final VS Bani Taplak akan disaksikan . Pak nonton gak ni bareng dan ?,0,1,0.696,False Positive
+"Tak perlu kita beriman kepada yg fiksi ,.. apa disampaikan oleh para ulama/kyai/ustadz didalam ceramahnya itu semua fiksi,..; Ayat?nya fiksi semua.. ; Bukan begitu pak ?",1,0,0.306,False Negative
+mulai sekarang aku akan memuji pak jokowi dan bu mega. aku takut dipenjara.,1,0,0.385,False Negative
+Wakil gubernur 1 tingkalakunya dalam berpakaian kaya anak kecil aja padahal seorang pejabat pemerintahan stres kali ni orang. ???,1,0,0.42,False Negative
+Yg sengsara kan si rais obral bacot mulu ga laku laku,0,1,0.683,False Positive
+Kalo aku dapat lesbi ni mmg mampos ah babi sial kau ni,0,1,0.594,False Positive
+Rev 1: jgn pilih ulama yg DEKAT DG KAFIR dan MUNAFIK,1,0,0.437,False Negative
+"si kunyuk makin gak jelas lama lama twitnya menggenapka generalisasi kaumnya , bacot tanpa mutu seperti yg sudah terlihat 2th terakhir disini.... sarap",1,0,0.415,False Negative
+"Percaya Muhammad nabi silahkan, asal tak rugikan yg lain, karena ada bom, Negara Wajib ungkap siapa Muhammad",1,0,0.297,False Negative
+aku tak tahu bahasa indon but SIALAN KOK MASIH BERKATA KATA LU BAJINGAN,1,0,0.318,False Negative
+Ada Orang tionghwa yang mengunakan izazah palsu. lalu ngaku tokoh masyarakat tionghwa sesungguhnya dia adalah sampah di Tg. Pinang. agama Kristen tapi sering di wihara itu nama nya Munafiq bagi Muslem.,1,0,0.36,False Negative
+Mood kerja berubah krn ni banci!,1,0,0.456,False Negative
+"Bangsa ini harus berani membahas secara terbuka dan beradab, Islam bukan agama, melainkan ajaran sesat yang merugikan",1,0,0.391,False Negative
+Tong kemana waktu pak presiden dihina,0,1,0.511,False Positive
+Kalau legislatif gagal. Kok diambil calon wakilnya. Yang bego ini siapa? kira-kira???,0,1,0.613,False Positive
+Brengsek itu bukan di liat dari ganteng/cantiknya orang tersebut! Skrg aja yg jelek-jelek pada sok laku. *miris*,0,1,0.583,False Positive
+mirip bener dengan cara2 komunis dulu,0,1,0.538,False Positive
+gini nich platipus idiot klo dikasi udara,1,0,0.383,False Negative
+Jempolnya kelebihan bacot,0,1,0.691,False Positive
+"Pak penjelasan berikut untuk mendorong Anda, mau mengklarifikasi kebenaran 25 Nabi Islam",1,0,0.498,False Negative
+"- Mau seleb td kelakuan kayak tai, dan ga disukai orang? Temen tipe pansos ini bakal tetep 'nunggangin'. Foto bareng, ngobrol bareng bahkan klo ga nyambung skalipun. Berbeda dengan fans ya... Pansos ini suka sama lo buat nunggangin arus yg dia pikir",1,0,0.316,False Negative
+heleh modar sana hush,0,1,0.647,False Positive
+Makanya banyak bergaul ya bro bukan digauli ya..wkwkwkw...7 tahun dikhianati coy...#sakitnyaditelor#...mau kencing onta mau tai babi suka suka kau bro..yg penting gak iq200 sekolam la bro...huahuahua...,0,1,0.511,False Positive
+Politisasi Radikal ciri khas Komunis.,0,1,0.665,False Positive
+Penghinaan ituu pak dikira tukang sablon kaos ð???ð???ð???ð???,0,1,0.577,False Positive
+Situ juga sarap berarti anjer,1,0,0.2,False Negative
+Polisi👮 Copot Tenda Becak Bertulis #2019GantiPresiden,0,1,0.95,False Positive
+artinya Banci nya randa,0,1,0.595,False Positive
+"Bentar lagi saya mau kultwit menanggapi pandangan soal fiksi. ; ; Saya tak setuju RG dikriminalisasi. Lawanlah ide dgn ide! ; ; Bahwa kaum sumbu pendek tumben ga koar2 menghujat RG dgn alasan penodaan agama, ya disyukuri aja. Mgkn mrk mau bela",1,0,0.402,False Negative
+Wahai umat bersatu jangan peduljkan mereka membelot ke Jkw itu petunjuk Allah bahwa is tdk Amanah & demi uang/jabatan/ kasus.Maju USIR Aseng,0,1,0.747,False Positive
+bikin rusuh negara supaya perusahaan tambang asing bisa masuk,1,0,0.411,False Negative
+bajingan tengik memang,0,1,0.71,False Positive
+bolot anak alay maxx ini mah biduan kebo parah nyebelin suka bikin marah2 mesum bau pedean tapi dia mudbus,1,0,0.443,False Negative
+19.pemimpindarimasjid adalah pemimpin yg dapat mengajak kita untuk menjalankan syariat Islam secara sungguh-sungguh. Jatuhkan pemimpin non muslim,1,0,0.216,False Negative
+"Tai lah,, kalo rakyat jelata sewenang- wenang kalian menderek,, giliran anggota DPRD eeemelawan,, mana buktinya kalo di mata hukum kita sama?..",1,0,0.495,False Negative
+Inilah efek ajaran bani cingkrang jidat item pantat panci.,1,0,0.432,False Negative
+"Bapak bangsa Indonesia adalah Sukano, bukan ulama, kiai, atau pejuang muslim. Pejuang muslim mendirikan Negara Islam",1,0,0.48,False Negative
+"Sekalian istilah kopar lapor, PKI, aseng asing, pri dan no-pri....karena sejatinya kita satu NKRI",0,1,0.591,False Positive
+Keterlaluan kalo ada manusia yang doyan sama Sontoloyo model ginian,1,0,0.488,False Negative
+"Kalau dpkir walaupun kita tdk stuju ""islam nusantara""tp scr gak langsung nama ""islam"" kena kena juga imbasnya Brengsek tuh Antek Zionis yg nyelip diormas !!",1,0,0.429,False Negative
+Males gua bacanya onta,1,0,0.364,False Negative
+Tolong dong orang bego gak usah dikasih lapak min,0,1,0.654,False Positive
+Puasa ora sok sokan gaweni story bukber kantor. Ngentod fuck pencitraan. Yosy Bin Darto,1,0,0.433,False Negative
+"Hanya di rezim ini wibu dipersekusi, bong-bong",0,1,0.667,False Positive
+kunyuk Asia...antek asing,1,0,0.327,False Negative
+Dia jjkp. Jomblo jablay kebelet pacaran.,1,0,0.47,False Negative
+6 (enam) bani-manusia itu = masyarakat ???,0,1,0.723,False Positive
+"Dia akan berusaha menghindari perbuatan tercela seperti korupsi, kolusi, nepotisme, kejahatan, dan perbuatan negatif lainnya. Tidak seperti Rezim pengusaha sekarang ini. Hehe...",1,0,0.431,False Negative
+LAHSI KAMPANG GUA DI DULUIN PARAH LO JEP KAN GUA JOMBLO SNDRI NIH,0,1,0.739,False Positive
+11 GB raib dicuri oleh providernya sendiri kan kampret,1,0,0.462,False Negative
+Ini anak aslinya geblek apa gimana ya? Tp likeable,1,0,0.407,False Negative
+"Kata orang jawa, moto picrk kuping budek, rai gedek pada masalah yg dihadapi rakyat. Kalian ingin populer dg cara hina",0,1,0.544,False Positive
+"Bukannya menyelesaikan permasalahan yang ada di Jakarta, eh malah datang ke #sumut ikut pilkada. Mau lari dari panggilan KPK ya begini nih cara kotornyaa #register40 #DjarotCalonNapi #medan #pilgubsu2018 #pilkada2018",1,0,0.179,False Negative
+Dan mulut terlalu besar untuk mengumbar..tapi kerja untuk negri ini sangat tidak memuaskan,1,0,0.342,False Negative
+"bong suka bgt hebohin hal2 receh. Pohon plastik lah, bambu lah. Giliran utk issue2 besar kyk ekonomi yng anjlok, tka ilegal merajalele, ketahanan nasional, dll mereka mingkem. Emang kapasitas otaknya kecil kali ya, g",1,0,0.456,False Negative
+"Na'am bro, pemilihan presiden 2019 Nanti sy akan Istiqomah Pilih Pak Subianto sbg Presiden . Pak akan sy lengserkan di 2024!",1,0,0.472,False Negative
+Kalau sudah begini rame - rame saling cuci tangan. Cari aman masing - masing..... Dasar gubernur curang,1,0,0.339,False Negative
+babi apaa sialll,0,1,0.638,False Positive
+Saya SS fitnah anda !,0,1,0.591,False Positive
+"Islam Nusantara produk JIL, dipasarkan dg gencar oleh antek JIL. Sementara JIL anti Arab, tapi pro Aseng! Kata (alm) KH. Hasyim Muzadi,",1,0,0.235,False Negative
+"Itu islam sontoloyo...anna. puasa bln syawal lebaranya bln suro perayaannya di tempat setan seperti laut selatan, gunung kawi.",1,0,0.426,False Negative
+halah kampret. baru mau ngirim,0,1,0.645,False Positive
+Himpunan Tai Iblis,0,1,0.57,False Positive
+Brengsek anjirittt siaaaaallllllll aku benciiiiiiiiiiiiiiiiiiiii jahaaaaaaaaaaatttttttt,1,0,0.5,False Negative
+pdhl gampang yak klo gak mau disebut kafir ya udh syahadat aja,0,1,0.541,False Positive

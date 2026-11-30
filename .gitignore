@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data mentah: diunduh otomatis oleh `src/data_utils.py` (jangan di-commit)
+data/*.csv
+
+# Model: file besar tidak di-commit, kecuali baseline yang kecil
+models/*
+!models/baseline_tfidf_lr.joblib
+
+# Lain-lain
+.DS_Store
+.env
+wandb/
