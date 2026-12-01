@@ -4,7 +4,7 @@ Klasifikasi tweet berbahasa Indonesia menjadi **ujaran kebencian (hate speech)**
 membandingkan baseline klasik (**TF-IDF + Logistic Regression**) dengan **fine-tuning IndoBERT**,
 lengkap dengan analisis kesalahan dan demo web interaktif.
 
-> 🔗 **Demo:** _(tambahkan link Hugging Face Spaces di sini setelah deploy)_
+> 🔗 **Demo: https://ujarankebencian.streamlit.app/** _(tambahkan link Hugging Face Spaces di sini setelah deploy)_
 
 ## Kenapa proyek ini
 
