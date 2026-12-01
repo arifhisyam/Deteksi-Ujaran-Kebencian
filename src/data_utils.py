@@ -42,11 +42,13 @@ _REPEATED_CHARS = re.compile(r"(.)\1{2,}")  # "bangeeet" -> "banget"
 _NON_ALNUM = re.compile(r"[^a-z0-9\s]")
 
 
-def download_data(data_dir: Path | str = DATA_DIR) -> Path:
-    """Unduh file dataset dari GitHub peneliti (hanya jika belum ada)."""
+def download_data(data_dir: Path | str = DATA_DIR, files: list[str] | None = None) -> Path:
+    """Unduh file dataset dari GitHub peneliti (hanya jika belum ada).
+
+    `files` = daftar nama file yang diunduh; default semua file di DATA_FILES."""
     data_dir = Path(data_dir)
     data_dir.mkdir(parents=True, exist_ok=True)
-    for name in DATA_FILES:
+    for name in files or DATA_FILES:
         dest = data_dir / name
         if not dest.exists():
             print(f"Mengunduh {name} ...")
@@ -71,7 +73,7 @@ def load_slang_dict(data_dir: Path | str = DATA_DIR) -> dict[str, str]:
     """Kamus slang/typo -> kata baku (new_kamusalay.csv), mis. 'jgn' -> 'jangan'."""
     path = Path(data_dir) / "new_kamusalay.csv"
     if not path.exists():
-        download_data(data_dir)
+        download_data(data_dir, files=["new_kamusalay.csv"])  # hanya kamus, bukan seluruh dataset
     kamus = pd.read_csv(
         path, encoding="ISO-8859-1", header=None, names=["slang", "formal"]
     ).dropna()

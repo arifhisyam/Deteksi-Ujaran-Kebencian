@@ -1,0 +1,24 @@
+# Dependensi LENGKAP untuk pengembangan lokal (notebook, IndoBERT, tes, demo Gradio)
+# Untuk deploy Streamlit Cloud dipakai requirements.txt yang lebih ringan.
+
+# Data & model klasik
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+joblib>=1.3
+
+# Visualisasi
+matplotlib>=3.7
+seaborn>=0.12
+
+# Fine-tuning IndoBERT
+torch>=2.1
+transformers>=4.40
+accelerate>=0.27
+
+# Demo web
+gradio>=5.0
+
+# Pengembangan (opsional)
+pytest>=7.0
+jupyter>=1.0
